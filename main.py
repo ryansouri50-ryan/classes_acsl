@@ -28,6 +28,19 @@ class Book:
             raise ValueError
         else:
             self._year=value
+    
+    def display_attribute(self,attribute):
+        tuple_of_attributes=(name,year,pages,author)
+        attribute=str(input("Which attribute of the book would you like to display?"))
+        if attribute not in tuple_of_attributes:
+            raise ValueError("Invalid attribute")
+        elif len(attribute)=0:
+            raise ValueError("No whitespace attributes allowed")
+        else:
+            return f"{attribute.upper()}: {getattr(self, attribute)()}"
+
+            
+        
 
 
     @property
@@ -46,8 +59,9 @@ class Book:
         return self._author
     def __str__(self):
         return "Book"
+    
 """Format is name,year,pages,author"""
 #book1 and book2 are instances of the book class
-#book1=Book()
-#book2=Book()    
+#book1=Book(The class will choose the book credentials)
+#book2=Book(The class will choose the book credentials)    
     
