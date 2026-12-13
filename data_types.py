@@ -1,14 +1,29 @@
-def hide_credit_card(card_number: str) -> str:
-    cleaned = card_number.replace(" ", "").replace("-", "")
-    if len(cleaned) <= 4:
-        return cleaned
-    return "*" * (len(cleaned) - 4) + cleaned[-4:]
-
-
-def apartament_pin(room_number:int,name:str,floor:int):
-    pin=str(name.upper())+str(room_number)+str(floor)
-    return pin
-#What happens if you add str data types together
-#Suppose room_number=4085 and floor=5
-#Will room_number+floor be equal to 4090 or 40855?
-
+#String/str
+string_variable="Hello World"
+#Integer/int
+integer_variable=5
+#Float/float
+#Floats have decimal places
+float_variable=6.0
+#List/list
+#Lists can be indexed (you will learn later)
+#Lists are always in order and duplicating is allowed 
+list_variable=[1,2,3,4,5,6]
+#Set/set
+#Sets are faster to look up but are not ordered. They cannot be indexed,
+set_variable={1,2,3,4,5,6}
+#Tuple/tuple
+#Tuples are immutable which means they cannot be modified
+tuple_variable=(1,2,3,4,5,6)
+#Dictionary/dict
+#Keys are on the left side. Values are on the right
+#Dictionaries are useful for organizing data
+dict_variable={
+    "Ryan":10,
+    "Bryan":20,
+    "Codey":50
+    
+}
+#Task: Create a dictionary that represents how many points each player has in an arcade game. Think about how keys and values should be organized.
+#Challenge: Grab all of the keys and all of the values seperately using indexing. Print them. (You can ask for help of how to index keys and values)
+#SUPER CHALLENGE: Go through each key/value pair using iteration and print a string in the form of "<key> has <value> points!" <key> and <value> are placeholders.
