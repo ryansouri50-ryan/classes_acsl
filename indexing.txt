@@ -9,4 +9,4 @@ else:
 
 
 
-#What will string[0] print
+What will string[0] print
